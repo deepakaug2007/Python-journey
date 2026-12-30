@@ -1,0 +1,16 @@
+#Q3)--->>> Find the Greatest Element
+# Find the greatest element 
+# Example:
+# Input: [2, 96, 69, 77, 145, 20]
+# Output: Max elemenlt = 145 
+#  found at 4 index
+# ~
+# l = [12,33,46,45,333,56,46,463,67,87]
+# max = 0
+# for i in range (len(l)):
+#     if i == 0:
+#         max = l[i]
+#     if l[i]>max:
+#         max = l[i]
+# print(f"Your max value in list is {max}")
+
