@@ -1,0 +1,16 @@
+#Q5)---->>> Question: Sort a List in Ascending Order
+
+# Write a Python program to sort the elements of a list in
+# ascending order without using the built-in sort() method.
+
+# # Example:
+# Input:  [64, 34, 25, 12, 22, 11, 9]
+# Output: [9, 11, 12, 22, 25, 34, 64]
+# l = [43,24,34,64,64,776,35,355]
+# for j in range (len(l)-1):
+#     for i in range (len(l)-1-j):
+#         if l[i] > l[i+1]:
+#             l[i],l[i+1] = l[i+1],l[i]
+# print(l)
+
+   
