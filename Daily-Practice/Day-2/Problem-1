@@ -1,0 +1,12 @@
+#Q1-->> Mean of List Elements
+# Calculate the average of all elements in a list.
+# Example:
+# Input: [10, 20, 30, 40]
+# Output: Mean = 25.0
+
+# l = [10,20,30,40,50,60]
+# total = 0
+# for i in range(len(l)):
+#     total +=l[i]
+#     ave = total/len(l)
+# print(ave)
