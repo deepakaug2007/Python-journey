@@ -1,0 +1,19 @@
+""" Question 5)--->>>
+# Palindromic List
+# Check whether the list reads
+# the same from front and back.
+# Example:
+# Input: [2, 3, 15, 15, 3, 2]
+# Output: Palindromic List
+# """
+l = [1,2,3,4,5,5,23,4,3,2,1]
+v = len(l)-1
+for i in range (0,len(l)//2):
+    if l[i] == l[v]:
+        v = v-1
+        continue
+    else:
+        print("not a pelendrome list")
+        break
+else:
+    print("A pelendrome list.")
