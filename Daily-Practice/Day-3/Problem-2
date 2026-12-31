@@ -1,0 +1,23 @@
+""" Question 2)-->>
+# Find the Second Greatest Element
+# Find the second-greatest distinct element.
+# Example:
+# Input: [2, 96, 69, 77, 145, 20]
+# Output: Second greatest element = 96
+"""
+
+l = [23,43,54,654,75,464,54,646,34,3535]
+large = 0
+for i in range(len(l)):
+    if i == 0:
+        large = l[i]
+    if large<l[i]:
+        large = l[i]
+l.remove(large)
+sec_large = 0
+for i in range (len(l)):
+    if i==0:
+        sec_large = l[i]
+    if sec_large<l[i]:
+        sec_large = l[i]
+print(f"Your second largest element is {sec_large}")
